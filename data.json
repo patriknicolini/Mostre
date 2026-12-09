@@ -1,5 +1,5 @@
 {
-  "generated_at": "08 December 2026, 16:10 UTC",
+  "generated_at": "09 December 2026, 18:39 UTC",
   "cities": {
     "trieste": {
       "city": "Trieste",
@@ -21,6 +21,12 @@
           "venue": "Museo LETS Filippo Tommaso Marinetti e l’Avanguardia futurista a Trieste. 1876-2026 Filippo Tommaso Marinetti è scrittore deciso a scuotere le menti e gli animi incapaci di cogliere il cambiamento dei tempi. La mostra, articola...",
           "dates": "dal 20 Novembre 2026 al 1 Febbraio 2027",
           "url": "https://www.arte.it/calendario-arte/trieste/mostra-filippo-tommaso-marinetti-e-l-avanguardia-futurista-a-trieste-1876-2026-104757"
+        },
+        {
+          "title": "Beloved",
+          "venue": "Sedi varie BELOVED",
+          "dates": "dal 19 Marzo 2027 al 2 Gennaio 2028",
+          "url": "https://www.arte.it/calendario-arte/trieste/mostra-beloved-105036"
         }
       ]
     },
