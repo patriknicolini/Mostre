@@ -1,9 +1,15 @@
 {
-  "generated_at": "10 December 2026, 20:31 UTC",
+  "generated_at": "11 December 2026, 21:40 UTC",
   "cities": {
     "trieste": {
       "city": "Trieste",
       "exhibitions": [
+        {
+          "title": "Stefano graziani deriva dei continenti",
+          "venue": "Magazzino delle Idee Stefano Graziani Deriva dei continenti Dal 12 dicembre 2026 al 31 marzo 2027 il Magazzino delle Idee di Trieste presenta Deriva dei continenti, la mostra dedicata a&nbsp...",
+          "dates": "dal 11 Dicembre 2026 al 31 Marzo 2027",
+          "url": "https://www.arte.it/calendario-arte/trieste/mostra-stefano-graziani-deriva-dei-continenti-104928"
+        },
         {
           "title": "Carlo mirella sbisà amore arte",
           "venue": "Magazzino 26 Carlo & Mirella Sbisà. Amore & Arte La mostra Carlo & Mirella Schott Sbisà. Amore & Arte è promossa dal Comune di Trieste – Assessorato alle Politiche de...",
