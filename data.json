@@ -1,5 +1,5 @@
 {
-  "generated_at": "14 December 2026, 21:56 UTC",
+  "generated_at": "16 December 2026, 00:53 UTC",
   "cities": {
     "trieste": {
       "city": "Trieste",
@@ -46,6 +46,12 @@
           "url": "https://www.arte.it/calendario-arte/udine/mostra-rinascite-da-leonardo-da-vinci-al-contemporaneo-104642"
         },
         {
+          "title": "New york superstars",
+          "venue": "Casa Cavazzini – Museo d’Arte Moderna e Contemporanea New York Superstars Da Jean-Michel Basquiat a Andy Warhol, da Francesco Clemente a Keith Haring: con “New York Superstars” Udine e il Friuli Venezia Giulia si...",
+          "dates": "dal 16 Dicembre 2026 al 2 Maggio 2027",
+          "url": "https://www.arte.it/calendario-arte/udine/mostra-new-york-superstars-104828"
+        },
+        {
           "title": "Marco petrus vitale petrus 2026 1976",
           "venue": "LoStudiolo Marco Petrus Vitale Petrus 2026 1976 LoStudiolo presenta, dal 14 novembre al 23 dicembre 2026, la mostra Marco Petrus Vitale Petrus 2026 1976. L’esposizione riporta a Udine l’...",
           "dates": "dal 14 Novembre 2026 al 23 Dicembre 2026",
@@ -68,12 +74,6 @@
           "venue": "Casa Zigaina Casa Zigaina, luogo magico e dell’anima La “bellissima casa di Zigaina”, così definita da Pier Paolo Pasolini, amico del pittore, è stata acquistata dalla Regione A... (Cervignano del Friuli)",
           "dates": "dal 18 Dicembre 2024 al 31 Dicembre 2030",
           "url": "https://www.arte.it/calendario-arte/udine/mostra-casa-zigaina-luogo-magico-e-dell-anima-100115"
-        },
-        {
-          "title": "Nicola benois scenografo del novecento maria callas la scala e l arte del teatro a villa manin",
-          "venue": "Villa Manin Nicola Benois. Scenografo del Novecento. Maria Callas, la Scala e l’arte del teatro a Villa Manin (Codroipo)",
-          "dates": "dal 19 Dicembre 2027 al 4 Aprile 2027",
-          "url": "https://www.arte.it/calendario-arte/udine/mostra-nicola-benois-scenografo-del-novecento-maria-callas-la-scala-e-l-arte-del-teatro-a-villa-manin-104842"
         }
       ]
     },
@@ -85,6 +85,12 @@
           "venue": "Museo Civico d'Arte di Palazzo Ricchier Francesco Dolfo. Fuoriserie Tra gli appuntamenti che inaugurano il calendario di Pordenone Capitale Italiana della Cultura 2027, il Museo Civico d'Arte di Palazzo Ricchieri prese...",
           "dates": "dal 7 Novembre 2026 al 27 Dicembre 2026",
           "url": "https://www.arte.it/calendario-arte/pordenone/mostra-francesco-dolfo-fuoriserie-104427"
+        },
+        {
+          "title": "Ferite fragilità e resistenza da tintoretto a fontana",
+          "venue": "Sedi varie FERITE. Fragilità e resistenza da Tintoretto a Fontana",
+          "dates": "dal 18 Settembre 2027 al 31 Gennaio 2028",
+          "url": "https://www.arte.it/calendario-arte/pordenone/mostra-ferite-fragilità-e-resistenza-da-tintoretto-a-fontana-105082"
         },
         {
           "title": "Dino buzzati poema a fumetti orfeo",
