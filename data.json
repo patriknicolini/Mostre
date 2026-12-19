@@ -1,5 +1,5 @@
 {
-  "generated_at": "18 December 2026, 10:55 UTC",
+  "generated_at": "19 December 2026, 10:26 UTC",
   "cities": {
     "trieste": {
       "city": "Trieste",
@@ -39,6 +39,12 @@
     "udine": {
       "city": "Udine",
       "exhibitions": [
+        {
+          "title": "Nicola benois scenografo del novecento maria callas la scala e l arte del teatro a villa manin",
+          "venue": "Villa Manin Nicola Benois. Scenografo del Novecento. Maria Callas, la Scala e l’arte del teatro a Villa Manin Dal 19 dicembre 2026 al 4 aprile 2027 Villa Manin presenta NICOLA BENOIS SCENOGRAFO DEL NOVECENTO. Maria Callas, la Scala e l’arte del teatro a ... (Codroipo)",
+          "dates": "dal 19 Dicembre 2026 al 4 Aprile 2027",
+          "url": "https://www.arte.it/calendario-arte/udine/mostra-nicola-benois-scenografo-del-novecento-maria-callas-la-scala-e-l-arte-del-teatro-a-villa-manin-104842"
+        },
         {
           "title": "Rinascite da leonardo da vinci al contemporaneo",
           "venue": "Villa Manin RINASCITE. Da Leonardo da Vinci al contemporaneo Nel cinquantesimo anniversario del devastante terremoto che nel 1976 colpì il Friuli, la Regione Autonoma Friuli Venezia Giulia ed ERPAC presen... (Codroipo)",
@@ -85,6 +91,12 @@
           "venue": "Museo Civico d'Arte di Palazzo Ricchier Francesco Dolfo. Fuoriserie Tra gli appuntamenti che inaugurano il calendario di Pordenone Capitale Italiana della Cultura 2027, il Museo Civico d'Arte di Palazzo Ricchieri prese...",
           "dates": "dal 7 Novembre 2026 al 27 Dicembre 2026",
           "url": "https://www.arte.it/calendario-arte/pordenone/mostra-francesco-dolfo-fuoriserie-104427"
+        },
+        {
+          "title": "Celso costantini 150 anni la scultura come lingua universale",
+          "venue": "Galleria Civica \"Celso e Giovanni Costantini\" Celso Costantini 150 anni+ – La scultura come lingua universale Pastore, diplomatico, costruttore di ponti tra Oriente e Occidente, ma anche amante dell'arte e fine scultore capace di trasformare la materia in ling... (Castions di Zoppola)",
+          "dates": "dal 19 Dicembre 2026 al 18 Aprile 2027",
+          "url": "https://www.arte.it/calendario-arte/pordenone/mostra-celso-costantini-150-anni-la-scultura-come-lingua-universale-105073"
         },
         {
           "title": "Ferite fragilità e resistenza da tintoretto a fontana",
